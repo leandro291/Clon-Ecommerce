@@ -1,0 +1,322 @@
+[
+  {
+    "id": "bufanda-01",
+    "titulo": "Soft Knit Infinity Scarf",
+    "imagen": "./assets/imgs/bufanda/01.jpg",
+    "descripcion": "Bufanda de punto circular ultra suave, ideal para protegerte del frío con un estilo minimalista y cómodo.",
+    "categoria": {
+      "nombre": "Bufandas",
+      "id": "bufandas"
+    },
+    "precio": 45.00
+  },
+  {
+    "id": "bufanda-02",
+    "titulo": "Classic Plaid Winter Scarf",
+    "imagen": "./assets/imgs/bufanda/02.webp",
+    "descripcion": "Diseño clásico a cuadros con flecos, fabricada en lana sintética de alta calidad para un abrigo superior.",
+    "categoria": {
+      "nombre": "Bufandas",
+      "id": "bufandas"
+    },
+    "precio": 52.50
+  },
+  {
+    "id": "bufanda-03",
+    "titulo": "Geometric Pattern Wrap",
+    "imagen": "./assets/imgs/bufanda/03.jpg",
+    "descripcion": "Elegante chal con patrones geométricos modernos, versátil para usar como bufanda o capa ligera.",
+    "categoria": {
+      "nombre": "Bufandas",
+      "id": "bufandas"
+    },
+    "precio": 50.99,
+    "bestSeller": true
+  },
+  {
+    "id": "casaca-01",
+    "titulo": "Urban Bomber Streetwear",
+    "imagen": "./assets/imgs/casaca/01.webp",
+    "descripcion": "Casaca tipo bomber con acabado satinado y puños elásticos. Perfecta para un look urbano y resistente.",
+    "categoria": {
+      "nombre": "Casacas",
+      "id": "casacas"
+    },
+    "precio": 98.90
+  },
+  {
+    "id": "casaca-02",
+    "titulo": "Windrunner Essentials Parka",
+    "imagen": "./assets/imgs/casaca/02.webp",
+    "descripcion": "Parka técnica repelente al agua, diseñada para ofrecer máxima protección contra el viento en climas difíciles.",
+    "categoria": {
+      "nombre": "Casacas",
+      "id": "casacas"
+    },
+    "precio": 145.00,
+    "bestSeller": true
+  },
+  {
+    "id": "casaca-03",
+    "titulo": "Nike Repel Miler Jacket",
+    "imagen": "./assets/imgs/casaca/03.jpg",
+    "descripcion": "Chaqueta deportiva ligera con tecnología repelente a la lluvia, ideal para corredores y entrenamiento exterior.",
+    "categoria": {
+      "nombre": "Casacas",
+      "id": "casacas"
+    },
+    "precio": 50.99,
+    "bestSeller": true
+  },
+  {
+    "id": "lentes-01",
+    "titulo": "Retro Round Tortoise Shades",
+    "imagen": "./assets/imgs/lentes/01.webp",
+    "descripcion": "Lentes de sol con marco circular de carey. Estilo vintage con protección UV400 para tus ojos.",
+    "categoria": {
+      "nombre": "Lentes",
+      "id": "lentes"
+    },
+    "precio": 85.50
+  },
+  {
+    "id": "lentes-02",
+    "titulo": "Classic Aviator Gold Frame",
+    "imagen": "./assets/imgs/lentes/02.png",
+    "descripcion": "Los icónicos aviadores con marco metálico dorado y lunas polarizadas para una visión nítida.",
+    "categoria": {
+      "nombre": "Lentes",
+      "id": "lentes"
+    },
+    "precio": 110.00
+  },
+  {
+    "id": "lentes-03",
+    "titulo": "Nike Sportswear Futura Luxe",
+    "imagen": "./assets/imgs/lentes/03.jpg",
+    "descripcion": "Lentes deportivos de alto rendimiento con ajuste ergonómico y materiales resistentes al impacto.",
+    "categoria": {
+      "nombre": "Lentes",
+      "id": "lentes"
+    },
+    "precio": 160.00,
+    "bestSeller": true
+  },
+  {
+    "id": "lentes-04",
+    "titulo": "Modern Wayfarer Matte Black",
+    "imagen": "./assets/imgs/lentes/04.webp",
+    "descripcion": "Diseño moderno en acabado negro mate, un accesorio esencial que combina con cualquier outfit.",
+    "categoria": {
+      "nombre": "Lentes",
+      "id": "lentes"
+    },
+    "precio": 95.99
+  },
+  {
+    "id": "mochila-01",
+    "titulo": "Nike Sportswear Futura Luxe",
+    "imagen": "./assets/imgs/mochilas/01.jpg",
+    "descripcion": "Mochila premium con detalles satinados y múltiples compartimentos acolchados para dispositivos electrónicos.",
+    "categoria": {
+      "nombre": "Mochilas",
+      "id": "mochilas"
+    },
+    "precio": 130.00,
+    "bestSeller": true
+  },
+  {
+    "id": "mochila-02",
+    "titulo": "Heritage Elemental Backpack",
+    "imagen": "./assets/imgs/mochilas/02.webp",
+    "descripcion": "Diseño duradero de doble compartimento con correas acolchadas para mayor comodidad en el uso diario.",
+    "categoria": {
+      "nombre": "Mochilas",
+      "id": "mochilas"
+    },
+    "precio": 75.50
+  },
+  {
+    "id": "mochila-03",
+    "titulo": "Urban Explorer Roll-Top",
+    "imagen": "./assets/imgs/mochilas/03.jpg",
+    "descripcion": "Mochila estilo roll-top impermeable, ideal para ciclistas urbanos y aventureros que necesitan espacio ajustable.",
+    "categoria": {
+      "nombre": "Mochilas",
+      "id": "mochilas"
+    },
+    "precio": 115.00
+  },
+  {
+    "id": "pantalon-01",
+    "titulo": "Adicolor Classics Joggers",
+    "imagen": "./assets/imgs/pantalones/01.jpg",
+    "descripcion": "Joggers clásicos de algodón grueso con el ajuste perfecto para el descanso o el gimnasio.",
+    "categoria": {
+      "nombre": "Pantalones",
+      "id": "pantalones"
+    },
+    "precio": 63.85
+  },
+  {
+    "id": "pantalon-02",
+    "titulo": "Slim Fit Chino Pants",
+    "imagen": "./assets/imgs/pantalones/02.jpg",
+    "descripcion": "Pantalón estilo chino de corte entallado, ideal para ocasiones semi-formales y uso de oficina.",
+    "categoria": {
+      "nombre": "Pantalones",
+      "id": "pantalones"
+    },
+    "precio": 55.00,
+    "bestSeller": true
+  },
+  {
+    "id": "pantalon-03",
+    "titulo": "Urban Cargo Trousers",
+    "imagen": "./assets/imgs/pantalones/03.jpg",
+    "descripcion": "Pantalones cargo con bolsillos laterales reforzados, fabricados en tela ripstop de alta resistencia.",
+    "categoria": {
+      "nombre": "Pantalones",
+      "id": "pantalones"
+    },
+    "precio": 70.00
+  },
+  {
+    "id": "polera-01",
+    "titulo": "Yellow Reserved Hoodie",
+    "imagen": "./assets/imgs/poleras/01.webp",
+    "descripcion": "Polera con capucha en color amarillo vibrante, interior de felpa suave para máxima calidez.",
+    "categoria": {
+      "nombre": "Poleras",
+      "id": "poleras"
+    },
+    "precio": 155.00
+  },
+  {
+    "id": "polera-02",
+    "titulo": "Classic Grey Sweatshirt",
+    "imagen": "./assets/imgs/poleras/02.jpg",
+    "descripcion": "Sudadera básica gris sin capucha, un esencial de algodón que nunca pasa de moda.",
+    "categoria": {
+      "nombre": "Poleras",
+      "id": "poleras"
+    },
+    "precio": 89.90,
+    "bestSeller": true
+  },
+  {
+    "id": "polera-03",
+    "titulo": "Sporty Fleece Hoodie",
+    "imagen": "./assets/imgs/poleras/03.webp",
+    "descripcion": "Polera deportiva con tecnología de transpiración, ligera y perfecta para entrenar en días frescos.",
+    "categoria": {
+      "nombre": "Poleras",
+      "id": "poleras"
+    },
+    "precio": 110.00,
+    "bestSeller": true
+  },
+  {
+    "id": "polo-01",
+    "titulo": "Essential White Tee",
+    "imagen": "./assets/imgs/polos/01.webp",
+    "descripcion": "Polo blanco de algodón pima 100%, fresco, duradero y de tacto sumamente suave.",
+    "categoria": {
+      "nombre": "Polos",
+      "id": "polos"
+    },
+    "precio": 25.00
+  },
+  {
+    "id": "polo-02",
+    "titulo": "Graphic Street Style Polo",
+    "imagen": "./assets/imgs/polos/02.webp",
+    "descripcion": "Polo con estampado gráfico moderno de alta definición, diseñado para resaltar en la calle.",
+    "categoria": {
+      "nombre": "Polos",
+      "id": "polos"
+    },
+    "precio": 35.50,
+    "bestSeller": true
+  },
+  {
+    "id": "polo-03",
+    "titulo": "Minimalist Cotton Shirt",
+    "imagen": "./assets/imgs/polos/03.webp",
+    "descripcion": "Corte recto y minimalista, este polo es la base perfecta para cualquier combinación de ropa.",
+    "categoria": {
+      "nombre": "Polos",
+      "id": "polos"
+    },
+    "precio": 29.99,
+    "bestSeller": true
+  },
+  {
+    "id": "vestido-01",
+    "titulo": "Basic Dress Green",
+    "imagen": "./assets/imgs/vestidos/01.jpg",
+    "descripcion": "Vestido básico de corte sencillo y color verde bosque, cómodo para el día a día.",
+    "categoria": {
+      "nombre": "Vestidos",
+      "id": "vestidos"
+    },
+    "precio": 236.00
+  },
+  {
+    "id": "vestido-02",
+    "titulo": "Summer Floral Print",
+    "imagen": "./assets/imgs/vestidos/02.jpg",
+    "descripcion": "Vestido ligero con estampado floral primaveral, ideal para paseos bajo el sol o eventos casuales.",
+    "categoria": {
+      "nombre": "Vestidos",
+      "id": "vestidos"
+    },
+    "precio": 180.00,
+    "bestSeller": true
+  },
+  {
+    "id": "vestido-03",
+    "titulo": "Elegant Evening Gown",
+    "imagen": "./assets/imgs/vestidos/03.jpg",
+    "descripcion": "Vestido de noche de corte largo y elegante, con caída fluida para ocasiones formales especiales.",
+    "categoria": {
+      "nombre": "Vestidos",
+      "id": "vestidos"
+    },
+    "precio": 310.50
+  },
+  {
+    "id": "zapatilla-01",
+    "titulo": "Nike Air Zoom Pegasus",
+    "imagen": "./assets/imgs/zapatillas/01.webp",
+    "descripcion": "Zapatillas de running de alto rendimiento con amortiguación reactiva para corredores exigentes.",
+    "categoria": {
+      "nombre": "Zapatillas",
+      "id": "zapatillas"
+    },
+    "precio": 198.00
+  },
+  {
+    "id": "zapatilla-02",
+    "titulo": "Classic Canvas Sneakers",
+    "imagen": "./assets/imgs/zapatillas/02.jpg",
+    "descripcion": "Zapatillas de lona clásicas con suela de goma vulcanizada, durabilidad y estilo en un solo par.",
+    "categoria": {
+      "nombre": "Zapatillas",
+      "id": "zapatillas"
+    },
+    "precio": 75.00
+  },
+  {
+    "id": "zapatilla-03",
+    "titulo": "Running Performance Max",
+    "imagen": "./assets/imgs/zapatillas/03.jpg",
+    "descripcion": "Tecnología de máxima tracción y soporte lateral para entrenamientos intensos en cualquier superficie.",
+    "categoria": {
+      "nombre": "Zapatillas",
+      "id": "zapatillas"
+    },
+    "precio": 145.25,
+    "bestSeller": true
+  }
+]
