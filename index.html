@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto E-Commerce</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container-layout">
+        <header class="header">
+            <div class="header__top">
+                <div class="container">
+
+                    <form class="header__search search-form">
+                        <label class="search-form__label" for="search-input">
+                            <img class="search-form__icon" src="./assets/icons/icon-lupa.png" alt="Imagen de lupa">
+                        </label>
+                        <input class="search-form__input" type="search" id="search-input" placeholder="¿Que producto desea?"/>
+                    </form>
+                    
+                    <div class="header__logo logo">
+                        <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                        <h1 class="logo__title">Coral</h1>
+                        <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                    </div>
+        
+                    <div class="header__actions">
+                        <div class="header__action action">
+                            <a class="header__button button-usuario" href="#">
+                                <img class="action__image" src="./assets/icons/icon-user.png" alt="Imagen de personita">
+                                <span class="action__text">Account</span>
+                            </a>
+                        </div>
+
+                        <div class="header__action action">
+                            <a class="header__button button-cart" href="./carrito.html">
+                                <img class="action__image" src="./assets/icons/icon-cart.png" alt="Imagen de carrito">
+                                <span class="action__text">Shopping</span>
+                                <span id="numero" class="action__num">0</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="container line-color">
+
+            <nav class="header__nav nav">
+                <div class="container">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#product-collections">Jewelry & Accessories</a></li>
+                        <li class="nav__item"><a href="#product-collections">Clothing & Shoes</a></li>
+                        <li class="nav__item"><a href="#product-collections">Home & Living</a></li>
+                        <li class="nav__item"><a href="#product-collections">Wedding & Party</a></li>
+                        <li class="nav__item"><a href="#product-collections">Toys & Entertainment</a></li>
+                        <li class="nav__item"><a href="#product-collections">Art & Collectibles</a></li>
+                        <li class="nav__item"><a href="#product-collections">Craft Supplies & Tools</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                <div class="hero__container">
+                    <div class="container">
+
+                        <div class="hero__content">
+                            <h2 class="hero__title">Collections</h2>
+                            <p class="hero__text">You Can Explore And Shop Many Different Collections From Various Brands Here.</p>
+                            <a href="#product-collections" class="hero__button btn">
+                                <img class="btn__img" src="./assets/icons/icon-bag.png" alt="Imagen de bolsa de compra">Shop Now
+                            </a>
+                        </div>
+
+                        <div class="hero__image">
+                            <img class="hero__img" src="./assets/imgs/img-chica.png" alt="Imagen de chica modelo">
+                            <div class="decoration">
+                                <img class="decoration__image" src="./assets/icons/decoration-rectangle.png" alt="Imagen de decoracion">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="marks-grid">
+                <div class="marks-grid__container">
+                    <div class="container">
+
+                        <article class="mark-card">
+                            <img class="mark-card__image" src="./assets/imgs/img-marca4.png" alt="Imagen de marca Graphic Studio">
+                        </article>
+                        
+                        <article class="mark-card">
+                            <img class="mark-card__image" src="./assets/imgs/img-marca3.png" alt="Imagen de S.Salva Art Director">
+                        </article>
+
+                        <article class="mark-card">
+                            <img class="mark-card__image" src="./assets/imgs/img-marca2.png" alt="Imagen de Golden Studio">
+                        </article>
+                        
+                        <article class="mark-card">
+                            <img class="mark-card__image" src="./assets/imgs/img-marca5.png" alt="Imagen de Furniture Design">
+                        </article>
+
+                        <article class="mark-card">
+                            <img class="mark-card__image" src="./assets/imgs/img-marca1.png" alt="Imagen de Travel Lookbook">
+                        </article>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="popular">
+                <div class="container">
+                    <h2 class="popular__title">Explore new and popular styles</h2>
+                    <div class="popular__grid">
+
+                        <article class="popular-card big-card">
+                            <a href="#" class="popular-card__link">
+                                <img class="popular-card__image" src="./assets/imgs/img-modelo5.jpg" alt="Imagen de modelo con vestimenta marron">
+                            </a>
+                        </article>
+
+                        <article class="popular-card">
+                            <a href="#" class="popular-card__link">
+                                <img class="popular-card__image" src="./assets/imgs/img-modelo3.jpg" alt="Imagen modelo con vestimenta negra">
+                            </a>
+                        </article>
+
+                        <article class="popular-card">
+                            <a href="#" class="popular-card__link">
+                                <img class="popular-card__image" src="./assets/imgs/img-modelo2.jpg" alt="Imagen modelo con vestimenta blanca">
+                            </a>
+                        </article>
+
+                        <article class="popular-card">
+                            <a href="#" class="popular-card__link">
+                                <img class="popular-card__image" src="./assets/imgs/img-modelo4.jpg" alt="Imagen modelo con vestimenta roja">
+                            </a>
+                        </article>
+
+                        <article class="popular-card">
+                            <a href="#" class="popular-card__link">
+                                <img class="popular-card__image" src="./assets/imgs/img-modelo1.jpg" alt="Imagen modelo con casaca negra">
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="product-collections" class="products">
+                <div class="container">
+                    <h2 class="products__title">Or Subscribe To The Newsletter</h2>
+                    <div class="products__filters filters">
+                        <ul class="filters__list">
+
+                            <li class="filters__item ">
+                                <button data-category="all-products" class="filters__button button-category filter-bold">All Products</button> 
+                            </li>
+
+                            <li class="filters__item">
+                                <button data-category="polos" class="filters__button button-category">T-shirt</button>
+                            </li>
+
+                            <li class="filters__item">
+                                <button data-category="poleras" class="filters__button button-category">Hoodie</button>
+                            </li>
+
+                            <li class="filters__item">
+                                <button data-category="casacas" class="filters__button button-category">Jacket</button>
+                            </li>
+                            
+                        </ul>
+                        <button class="filters__button btn">
+                            <img class="btn__image" src="./assets/icons/icon-ancla.png" alt="Imagen de icono de fijado ">Filter
+                        </button>
+                    </div>
+
+                    <div id="products__grid" class="products__grid ">
+                        <!-- Logica de grids que se agrega en JavaScript -->
+                    </div>
+                </div>
+
+            </section>
+            
+            <section class="banner">
+                <div class="banner__container">
+                    <div class="banner__content">
+                        <a class="banner__link" href="#"><img class="banner__image" src="./assets/icons/icon-zara.png" alt="Icono del zara"></a>
+                        <p class="banner__text">Lustrous Yet Understated. The new Evening Wear Collection Exclusively Offered At The Reopened Giorgio Armani Boutique In Los Angeles</p>
+                        <a href="#best-products" class="banner__button">See Collection</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="best-products" class="best-seller">
+                <div class="best-seller__container ">
+                    <div class="container">
+
+                        <h2 class="best-seller__title">Best Sellers</h2>
+                        <div class="best-seller__filters filters">
+
+                            <ul class="filters__list">
+
+                                <li class="filters__item ">
+                                    <button data-category="all-products" class="filters__button button-category filter-bold">All Products</button> 
+                                </li>
+
+                                <li class="filters__item">
+                                    <button data-category="polos" class="filters__button button-category">T-shirt</button>
+                                </li>
+
+                                <li class="filters__item">
+                                    <button data-category="poleras" class="filters__button button-category">Hoodie</button>
+                                </li>
+
+                                <li class="filters__item">
+                                    <button data-category="casacas" class="filters__button button-category">Jacket</button>
+                                </li>
+
+                            </ul>
+
+                            <button class="filters__button btn">
+                                <img class="btn__image" src="./assets/icons/icon-ancla.png" alt="Imagen de filtro">Filter
+                            </button>
+                            
+                        </div>
+    
+                        <div id="best-seller__grid" class="best-seller__grid">
+                            <!-- Logica de grids que se agrega en JavaScript -->
+                        </div>    
+                    </div>
+                </div>
+            </section>
+
+            <section class="instagram">
+                <div class="instagram__container ">
+                    <div class="container">
+
+                        <h2 class="instagram__title">Follow Products And Discounts On Instagram</h2>
+                        <div class="instagram__grid">
+
+                            <article class="instagram__card">
+                                <a href="https://www.instagram.com/zara/" target="_blank">
+                                    <img class="instagram__image" src="./assets/imgs/img-promo5.jpg" alt="Imagen de chica saltando">
+                                </a>
+                            </article>
+
+                            <article class="instagram__card">
+                                <a href="https://www.instagram.com/zara/" target="_blank">
+                                    <img class="instagram__image" src="./assets/imgs/img-promo3.jpg" alt="Imagen de vestimenta verde con bolsa rosa">
+                                </a>
+                            </article>
+
+                            <article class="instagram__card">
+                                <a href="https://www.instagram.com/zara/" target="_blank">
+                                    <img class="instagram__image" src="./assets/imgs/img-promo6.jpg" alt="Imagen referencial a reloj">
+                                </a>
+                            </article>
+
+                            <article class="instagram__card">
+                                <a href="https://www.instagram.com/zara/" target="_blank">
+                                    <img class="instagram__image" src="./assets/imgs/img-promo2.jpg" alt="Imagen de vestido de chico con camisa marron">
+                                </a>
+                            </article>
+
+                            <article class="instagram__card">
+                                <a href="https://www.instagram.com/zara/" target="_blank">
+                                    <img class="instagram__image" src="./assets/imgs/img-promo4.jpg" alt="Imagen de vestido blanco">
+                                </a>
+                            </article>
+
+                            <article class="instagram__card">
+                                <a href="https://www.instagram.com/zara/" target="_blank">
+                                    <img class="instagram__image" src="./assets/imgs/img-promo1.jpg" alt="Imagen de reloj dorado">
+                                </a>
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <section class="newsletter">
+                        <div class="newsletter__container ">
+                            <div class="container">
+                                <h2 class="newsletter__title">Or Subscribe To The Newsletter</h2>
+                                <form class="newsletter__form">
+                                    <input type="email" class="newsletter__input" placeholder="Email Address...">
+                                    <button type="submit" class="newsletter__button">SUBMIT</button>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
+                    
+                </div>
+            </section>
+
+        </main>
+        <footer class="footer">
+
+            <section class="footer-top">
+                <div class="footer-top__container">
+                    <div class="container">
+
+                        <section class="footer-brand">
+                            <div class="logo">
+                                <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                                <h1 class="logo__title">Coral</h1>
+                                <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                            </div>
+
+                            <p class="footer-brand__text">Lorem Ipsum Dolor Sit Amet, Consectetur Adipscing Elit, Sed Do Eiusmod Tempor Incididunt Ut Labore Et Dolore Magna Aliqua</p>
+
+                            <div class="social-media">
+                                <a class="social-media__link" href="https://www.facebook.com/Zara"  target="_blank"><img class="social-media__img" src="./assets/icons/icon-facebook.png" alt="Icono de Facebook"></a>
+                                <a class="social-media__link" href="https://x.com/ZARA"  target="_blank"><img  class="social-media__img"src="./assets/icons/icon-x.png" alt="Icono de Twitter"></a>
+                                <a class="social-media__link" href="https://www.linkedin.com/company/zara/"  target="_blank"><img class="social-media__img" src="./assets/icons/icon-linkedin.png" alt="Icono de LinkeDin"></a>
+                                <a class="social-media__link" href="https://www.instagram.com/zara/"  target="_blank"><img  class="social-media__img" src="./assets/icons/icon-instagram.png" alt="Icono de Instagram"></a>
+                            </div>
+                        </section>
+    
+                        <section class="footer-links"> 
+                            <h3 class="footer-links__title">CATALOG</h3>
+                            <ul class="footer-links__list">
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Necklaces</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Hoodies</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Jewelry Box</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">T-shirt</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Jacket</a></li>
+                            </ul>
+                        </section>
+    
+                        <section class="footer-links"> 
+                            <h3 class="footer-links__title">ABOUT US</h3>
+                            <ul class="footer-links__list">
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Our Producers</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Sitemap</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">FAQ</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">About Us</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Terms & Conditions</a></li>
+                            </ul>
+                        </section>
+    
+                        <section class="footer-links"> 
+                            <h3 class="footer-links__title">CUSTOMER SERVICES</h3>
+                            <ul class="footer-links__list">
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Contact Us</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Track Your Order</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Product Care & Repair</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Book An Appointment</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Shipping & Returns</a></li>
+                            </ul>
+                        </section>  
+                    </div>
+                </div>
+            </section>
+            <section class="footer-bottom">
+                <div class="footer-bottom__container">
+                    <div class="container">
+                        <p class="footer-bottom__copyright">
+                            &copy; 2022 Coral, Inc.
+                        </p>
+
+                        <div class="footer-bottom__payments">
+                            <img class="footer-bottom__image" src="./assets/icons/icons-payment.png" alt="Imagen de metodos de pago">
+                        </div>
+
+                        <a class="footer-bottom__scroll" href="#">Scroll to top ⬆</a>
+                    </div>
+                </div>
+            </section>
+            
+        </footer>
+    </div>
+
+</body> 
+<script type="module" src="./js/main/main.js" ></script>
+</html>

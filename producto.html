@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto E-Commerce</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+    <div class="container-layout">
+        <header class="header">
+            <div class="header__top">
+                <div class="container">
+
+                    <form class="header__search search-form">
+                        <label class="search-form__label" for="search-input">
+                            <img class="search-form__icon" src="./assets/icons/icon-lupa.png" alt="Imagen de lupa">
+                        </label>
+                        <input class="search-form__input" type="search" id="search-input" placeholder="¿Que producto desea?"/>
+                    </form>
+                    
+                    <div class="header__logo logo">
+                        <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                        <h1 class="logo__title">Coral</h1>
+                        <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                    </div>
+        
+                    <div class="header__actions">
+                        <div class="header__action action">
+                            <a class="header__button button-usuario" href="#">
+                                <img class="action__image" src="./assets/icons/icon-user.png" alt="Imagen de personita">
+                                <span class="action__text">Account</span>
+                            </a>
+                        </div>
+
+                        <div class="header__action action">
+                            <a class="header__button button-cart" href="./carrito.html">
+                                <img class="action__image" src="./assets/icons/icon-cart.png" alt="Imagen de carrito">
+                                <span class="action__text">Shopping</span>
+                                <span id="numero" class="action__num">0</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="container line-color">
+
+            <nav class="header__nav nav">
+                <div class="container">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#product-collections">Jewelry & Accessories</a></li>
+                        <li class="nav__item"><a href="#product-collections">Clothing & Shoes</a></li>
+                        <li class="nav__item"><a href="#product-collections">Home & Living</a></li>
+                        <li class="nav__item"><a href="#product-collections">Wedding & Party</a></li>
+                        <li class="nav__item"><a href="#product-collections">Toys & Entertainment</a></li>
+                        <li class="nav__item"><a href="#product-collections">Art & Collectibles</a></li>
+                        <li class="nav__item"><a href="#product-collections">Craft Supplies & Tools</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main">
+
+            <nav class="navigation-return">
+                <div class="container">
+                    <a href="./index.html" class="navigation-return__button">
+                        <li class="navigation-return__item"><i class="bi bi-arrow-left"></i>Volver a la tienda</li>
+                    </a>
+                </div>
+            </nav>
+
+            <section id="product-details" class="product-details">
+                <!-- Creacion de producto dinamico en JS -->
+            </section>
+        </main>
+
+
+        <footer class="footer">
+
+            <section class="footer-top">
+                <div class="footer-top__container">
+                    <div class="container">
+
+                        <section class="footer-brand">
+                            <div class="logo">
+                                <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                                <h1 class="logo__title">Coral</h1>
+                                <span class="logo__decoration"><img src="./assets/icons/icon-title.png" alt="Decoracion de titulo"></span>
+                            </div>
+
+                            <p class="footer-brand__text">Lorem Ipsum Dolor Sit Amet, Consectetur Adipscing Elit, Sed Do Eiusmod Tempor Incididunt Ut Labore Et Dolore Magna Aliqua</p>
+
+                            <div class="social-media">
+                                <a class="social-media__link" href="https://www.facebook.com/Zara"  target="_blank"><img class="social-media__img" src="./assets/icons/icon-facebook.png" alt="Icono de Facebook"></a>
+                                <a class="social-media__link" href="https://x.com/ZARA"  target="_blank"><img  class="social-media__img"src="./assets/icons/icon-x.png" alt="Icono de Twitter"></a>
+                                <a class="social-media__link" href="https://www.linkedin.com/company/zara/"  target="_blank"><img class="social-media__img" src="./assets/icons/icon-linkedin.png" alt="Icono de LinkeDin"></a>
+                                <a class="social-media__link" href="https://www.instagram.com/zara/"  target="_blank"><img  class="social-media__img" src="./assets/icons/icon-instagram.png" alt="Icono de Instagram"></a>
+                            </div>
+                        </section>
+    
+                        <section class="footer-links"> 
+                            <h3 class="footer-links__title">CATALOG</h3>
+                            <ul class="footer-links__list">
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Necklaces</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Hoodies</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Jewelry Box</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">T-shirt</a></li>
+                                <li class="footer-links__item"><a class="footer-links__link" href="#">Jacket</a></li>
+                            </ul>
+                        </section>
+    
+                        <section class="footer-links"> 
+                            <h3 class="footer-links__title">ABOUT US</h3>
+                            <ul class="footer-links__list">
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Our Producers</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Sitemap</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">FAQ</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">About Us</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Terms & Conditions</a></li>
+                            </ul>
+                        </section>
+    
+                        <section class="footer-links"> 
+                            <h3 class="footer-links__title">CUSTOMER SERVICES</h3>
+                            <ul class="footer-links__list">
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Contact Us</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Track Your Order</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Product Care & Repair</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Book An Appointment</a></li>
+                                <li class="footer-links__item"><a href="#" class="footer-links__link">Shipping & Returns</a></li>
+                            </ul>
+                        </section>  
+                    </div>
+                </div>
+            </section>
+            <section class="footer-bottom">
+                <div class="footer-bottom__container">
+                    <div class="container">
+                        <p class="footer-bottom__copyright">
+                            &copy; 2022 Coral, Inc.
+                        </p>
+
+                        <div class="footer-bottom__payments">
+                            <img class="footer-bottom__image" src="./assets/icons/icons-payment.png" alt="Imagen de metodos de pago">
+                        </div>
+
+                        <a class="footer-bottom__scroll" href="#">Scroll to top ⬆</a>
+                    </div>
+                </div>
+            </section>
+            
+        </footer>
+    </div>
+</body> 
+<script type="module" src="./js/producto/producto.js" ></script>
+</html>
