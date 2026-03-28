@@ -1056,7 +1056,7 @@ body{
 .text-absolute{
     position: absolute;
     padding: 20px 30px;
-    background-color: #c76c4b;
+    background-color: rgb(143, 140, 140);
     width: 100%;
     bottom: 0px;
     z-index: 1;
